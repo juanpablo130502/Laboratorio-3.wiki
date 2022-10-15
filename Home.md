@@ -77,7 +77,7 @@ En esta práctica del laboratorio nos dimos cuenta que fue necesario aplicar los
 
 # _**DESAFIO**_
 
-Hubo una confusión en la asignación de la máscara subred para los PCs ya que no se les había asignado a cada PC y esta se pusieron por default.
+Hubo una confusión en la asignación de la máscara subred para los PCs ya que esta asignación se dío de manera default porque no se les habia asignado uno anteriormente.
 
 # _**REFERENCIAS**_
 
