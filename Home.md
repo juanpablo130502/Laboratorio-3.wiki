@@ -66,7 +66,10 @@ La configuración básica de los routers y de los switches hechas mediante los c
 
 Tráfico generado: Las siguientes imágenes muestran que existe un tráfico de paquetes en la red. 
 
-(FOTO)
+![image](https://user-images.githubusercontent.com/78219039/195966325-c0a000f5-2f86-4813-9ae9-9386e012ad74.png)
+
+![image](https://user-images.githubusercontent.com/78219039/195966332-83688095-8635-4406-8d63-5c806068bf9f.png)
+
 
 # _**CONCLUSIÓN**_
 
